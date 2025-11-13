@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "189446267699",
+    "project_id": "attendance-bc740",
+    "storage_bucket": "attendance-bc740.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:189446267699:android:0a6ee882a7d436fc9ed446",
+        "android_client_info": {
+          "package_name": "com.example.flutter_attendance"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1ipSp7WjwDqjuLFk2jWMcTNk7R7XxpDY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
